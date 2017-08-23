@@ -1,6 +1,6 @@
 # Dojo Ionic 🐙
 ### Desarrollo de aplicaciones empresariales 👓
-#### Universidad de Antiquia
+#### Universidad de Antioquia
 
 Esta actividad está diseñada para ser realizada en un tiempo de 1 hora y 30 minutos.
 
@@ -76,7 +76,7 @@ MyApp
 ##### [Documentación oficial](https://developer.github.com/v3/)
 Link: https://api.github.com
 
-Para comenzar con nuestra aplicación es necesario entender endender y analizar la API de Github, la cual vamos a consumir para visualizar la información de un usuario determinado.
+Para comenzar con nuestra aplicación es necesario entender y analizar la API de Github, la cual vamos a consumir para visualizar la información de un usuario determinado.
 
 #### Ver información de un usuario
 Para ver la información de un usuario solo en necesario realizar la siguiente petición get:
@@ -276,7 +276,7 @@ import { GitHubServiceProvider } from '../providers/git-hub-service/git-hub-serv
 export class AppModule {}
 ```
 
-En el archivo github.ts copiaremos el siguiente codigo para consumir la API de Github, ya que para efectos del ejercicio no es necesario profundizar en el tema.
+En el archivo github.ts copiaremos el siguiente código para consumir la API de Github, ya que para efectos del ejercicio no es necesario profundizar en el tema.
 
 ```typescript
 import { Injectable } from '@angular/core';
@@ -318,7 +318,7 @@ export class GitHubProvider {
 
  > Para mayor información de como consumir API en Ionic te recomendamos leer el siguiente [blog.](http://blog.ionic.io/10-minutes-with-ionic-2-calling-an-api/)
 
-Como podemos observar se tienen dos métodos los cuales reciben como parametro un string, el cual contiene los el nombre del usuario del cual queremos obtener información y retornan una promesa donde si la respuesta es exitosa retornará un JSON con la respuesta de la API.
+Como podemos observar se tienen dos métodos los cuales reciben como parámetro un string, el cual contiene los el nombre del usuario del cual queremos obtener información y retornan una promesa donde si la respuesta es exitosa retornará un JSON con la respuesta de la API.
 
 ### Pages
 Al crear el proyecto Ionic nos genera automáticamente la página Home, ésta es la que se muestra cuando corremos el proyecto. Contiene la siguiente estructura:
@@ -331,9 +331,9 @@ pages
     └── home.ts
 ```
 
-- En el archivo home.html incluiremos todo el diseño de las vistas, y los componentes que ionic nos ofrece.
+- En el archivo home.html incluimos todo el diseño de las vistas, y los componentes que ionic nos ofrece.
 - En home.scss podemos agregar estilos especializados.
-- Por último en el home.ts se agregará toda la lógica de la vista.
+- Por último en el home.ts se agrega toda la lógica de la vista.
 
 Para generar una nueva página, al igual que los providers, puedes generarlos de forma manual o automática. Para esta última solo es necesario ejecutar el siguiente comando:
 
@@ -362,7 +362,7 @@ constructor(private _github: GitHubServiceProvider) {
     }
 ```
 
-Para acceder a los métodos del provider solo es necesario llamarlo y mandar el parámetro solicitado. Ya que retorna una promera, es necesario acceder a la respuesta por medio de los métodos then y catch. 
+Para acceder a los métodos del provider solo es necesario llamar y mandar el parámetro solicitado. Ya que retorna una promera, es necesario acceder a la respuesta por medio de los métodos then y catch. 
 
 ```typescript
     this._github.buscarUsuario(this.username)
@@ -374,13 +374,13 @@ Para acceder a los métodos del provider solo es necesario llamarlo y mandar el 
 En caso de que la petición sea exitosa la respuesta será entregada en la variable response.
 
 #### Diseño
-Aquí tienes la libertad de explotar tu imaginación y diseñar la vista como prefieras. A continuación te listaremos algunos de los componentes que ofrece ionic y su uso.
+Aquí tienes la libertad de explotar tu imaginación y diseñar la vista como prefieras. A continuación te listamos algunos de los componentes que ofrece ionic y su uso.
 
 ##### Interpolación (Angular)
 La interpolación, nos facilita acceder a los datos que se tienen en el archivo .ts desde el html, solo en necesario escribir el nombre de la variable entre doble llave. Ejemplo: {{variable}}.
 
 ##### Ion-Title
-El titulo es el nombre que aparecerá en la barra superios de la aplicación.
+El título es el nombre que aparecerá en la barra superior de la aplicación.
 ```html
 <ion-title>Dojo Ionic</ion-title>
 ```
@@ -399,13 +399,13 @@ Allí puedes agrupar varios elementos para conformar un componente completo, com
   </ion-item>
 ```
 ### Botones
-También podemos agregar botones con estilos y asociarles una fuciones para cuando se les de click.
+También podemos agregar botones con estilos y asociarlos una fusiones para cuando se les de click.
 
 ```html
 <button ion-button color="secondary" (click)="saludar()">Hola Mundo</button>
 ```
 
-Para ver más componentes dirigete a la [documentación de Ionic.](http://ionicframework.com/docs/components)
+Para ver más componentes dirígete a la [documentación de Ionic.](http://ionicframework.com/docs/components)
 
 ### Reto
 Ya sabemos como acceder a la API y como diseñar las vistas, ahora solo debemos mostrar la información desde una vista.

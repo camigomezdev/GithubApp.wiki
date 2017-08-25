@@ -261,7 +261,7 @@ providers
 ```typescript
 .
 .
-import { GitHubServiceProvider } from '../providers/git-hub-service/git-hub-service';
+import { GithubProvider } from '../providers/git-hub-service/git-hub-service';
 import { HttpModule } from '@angular/http';
 
 @NgModule({
@@ -278,7 +278,7 @@ import { HttpModule } from '@angular/http';
     StatusBar,
     SplashScreen,
     {provide: ErrorHandler, useClass: IonicErrorHandler},
-    GitHubServiceProvider
+    GithubProvider
   ]
 })
 export class AppModule {}
@@ -292,7 +292,7 @@ import { Http } from '@angular/http';
 import 'rxjs/add/operator/map';
 
 @Injectable()
-export class GitHubProvider {
+export class GithubProvider {
 
     apiLink:any = "https://api.github.com/users/"
 

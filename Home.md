@@ -262,8 +262,16 @@ providers
 .
 .
 import { GitHubServiceProvider } from '../providers/git-hub-service/git-hub-service';
+import { HttpModule } from '@angular/http';
 
 @NgModule({
+  .
+  .
+  imports: [
+    BrowserModule,
+    IonicModule.forRoot(MyApp),
+    HttpModule
+  ],
   .
   .
   providers: [
@@ -311,7 +319,7 @@ export class GitHubProvider {
           },
           (error) => {
               reject("Error: "+ error)
-          }))
+          })
     })}
 }
 ```

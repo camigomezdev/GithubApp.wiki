@@ -12,7 +12,7 @@ Generar aplicación para listar los repositorios públicos de un usuario de gith
 2) npm v3.x.x
 3) Apache cordova y ionic v3.x.x
 ```
-npm instal -g cordova ionic
+npm install -g cordova ionic
 ```
 4) Editor de texto de su preferencia
 
